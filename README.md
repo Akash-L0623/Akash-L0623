@@ -16,3 +16,8 @@ A simple calculator with GUI made for BCA Project
 
 ### 📫 Connect with me
 I'm open to learning opportunities and internship
+### 📊 GitHub Stats
+
+![Akash's Stats](https://github-readme-stats.vercel.app/api?username=Akash-L0623&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-L0623&layout=compact&theme=radical)
