@@ -1,16 +1,18 @@
-## Hi there 👋
+### 👋 Hi, I'm Akash!
 
-<!--
-**Akash-L0623/Akash-L0623** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BCA Student** | 💻 **Aspiring Python Developer**
+📍 **Mysore, Karnataka, India**
 
-Here are some ideas to get you started:
+### 🚀 About Me
+I'm a BCA student passionate about Python and GUI Application Development. 
+Currently building projects with Tkinter and learning new things every day!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech Stack
+`Python` `Tkinter` `Git` `GitHub`
+
+### 📌 Featured Project
+[**GUI Calculator - Python Tkinter**](https://github.com/Akash-L0623/calculator-python)  
+A simple calculator with GUI made for BCA Project
+
+### 📫 Connect with me
+I'm open to learning opportunities and internship
